@@ -16,7 +16,7 @@ I build backends and the platforms around them: multi-tenant SaaS, AI and RAG se
 
 - **[Lyfe](https://lyfe.care) UK.** The platform behind at-home blood testing: a FastAPI backend that takes lab results in over HL7 and turns them into structured biomarkers, a Next.js storefront, and the staff back office. Cognito for auth, and an end-to-end suite gates every deploy.
 - **[UNVRS](https://unvrs.ai).** AI that checks a blood sample before it reaches the lab: a serverless AWS backend, the image-inference service for sample quality, a QC evaluation pipeline, and the company site on S3 + CloudFront via SST.
-- **Open source.** ClipSync, SpecTwin and Doc Hub RAG, all below and all moving this week.
+- **Open source.** Escrow, ClipSync and Doc Hub RAG, all below and all moving this week.
 
 ## Stack
 
