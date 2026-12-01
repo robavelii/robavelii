@@ -81,48 +81,21 @@ I build backends and the platforms around them: multi-tenant SaaS, AI and RAG se
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>SpecTwin</h3>
-      Import an OpenAPI contract and get a hosted, stateful sandbox of that API. Scenarios are versioned JSON with a seed, a controlled clock, idempotency rules and injected failures, so a test can replay "three 429s, then success" the same way every time.
-      <br><br>
-      <code>TypeScript</code> <code>NestJS</code> <code>Fastify</code> <code>Next.js</code> <code>PostgreSQL</code>
-      <br><i>Source private for now</i>
-    </td>
-    <td width="50%" valign="top">
       <h3><a href="https://github.com/robavelii/doc-hub-rag">Doc Hub RAG</a></h3>
       Multi-tenant SaaS where a company uploads its knowledge base and gets a private AI assistant over it. Each tenant is fully isolated.
       <br><br>
       <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/robavelii/rivet">Rivet</a></h3>
       Multi-tenant workflow automation platform in the same space as Zapier, n8n and Make, written as an open-source reference for enterprise NestJS backend architecture.
       <br><br>
       <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/medassist-ai">MedAssist AI</a></h3>
-      Clinical decision support for healthcare professionals: triage, medication, lab and radiology modules behind one chat, with prompt-injection guards, a response cache and per-endpoint cost tracking.
-      <br><br>
-      <code>Python</code> <code>FastAPI</code> <code>LiteLLM</code> <code>PostgreSQL</code>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/hellgate">Hellgate</a></h3>
-      API gateway and authentication service for microservice deployments, deliberately technology-agnostic so the services behind it can be written in anything.
-      <br><br>
-      <code>Java</code> <code>Spring Boot</code> <code>JWT</code> <code>Redis</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://robelfekadu.com/#projects">Everything else</a></h3>
-      The full list, including client work I can describe but not link, is on my site, with write-ups of how things work on the <a href="https://robelfekadu.com/blog">blog</a>.
-      <br><br>
-      <a href="https://robelfekadu.com">robelfekadu.com</a>
-    </td>
   </tr>
 </table>
+
+More projects, including client work I can describe but not link, are on <a href="https://robelfekadu.com/#projects">robelfekadu.com</a>, with write-ups on the <a href="https://robelfekadu.com/blog">blog</a>.
 
 ## Activity
 
