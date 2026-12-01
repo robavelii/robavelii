@@ -65,45 +65,61 @@ I build backends and the platforms around them: multi-tenant SaaS, AI and RAG se
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/clipboard-worker">ClipSync</a></h3>
-      End-to-end encrypted clipboard sync across your own machines. Copy on one, paste on another; the server only ever sees ciphertext.
+      <h3><a href="https://github.com/robavelii/escrow-platform">Escrow</a></h3>
+      An escrow platform for Ethiopia: the buyer pays in, the seller delivers, the money moves only when the buyer confirms. A double-entry ledger the database keeps honest, one state machine every change goes through, and an Android phone as the first Telebirr payment rail.
       <br><br>
-      <code>Cloudflare Workers</code> <code>Durable Objects</code> <code>D1</code> <code>Hono</code> <code>Tauri</code>
-      <br><a href="https://clip.rfh.et">clip.rfh.et</a>
+      <code>Kotlin</code> <code>Spring Boot</code> <code>PostgreSQL</code> <code>Keycloak</code> <code>Next.js</code> <code>Android</code>
+      <br><a href="https://robelfekadu.com/blog/escrow">Read the write-up</a>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/rivet">Rivet</a></h3>
-      Multi-tenant workflow automation in the space of n8n and Zapier, written as an open reference for enterprise NestJS architecture. Work in progress.
+      <h3><a href="https://github.com/robavelii/clipboard-worker">ClipSync</a></h3>
+      End-to-end encrypted clipboard sync across your own devices. Copy on one machine, paste on another; the server relays and stores ciphertext only.
       <br><br>
-      <code>NestJS</code> <code>BullMQ</code> <code>Prisma</code> <code>OpenTelemetry</code> <code>React Flow</code>
+      <code>TypeScript</code> <code>Cloudflare Workers</code> <code>Durable Objects</code> <code>D1</code> <code>Tauri</code>
+      <br><a href="https://clip.rfh.et">clip.rfh.et</a> · <a href="https://robelfekadu.com/blog/clipsync">Read the write-up</a>
     </td>
   </tr>
   <tr>
+    <td width="50%" valign="top">
+      <h3>SpecTwin</h3>
+      Import an OpenAPI contract and get a hosted, stateful sandbox of that API. Scenarios are versioned JSON with a seed, a controlled clock, idempotency rules and injected failures, so a test can replay "three 429s, then success" the same way every time.
+      <br><br>
+      <code>TypeScript</code> <code>NestJS</code> <code>Fastify</code> <code>Next.js</code> <code>PostgreSQL</code>
+      <br><i>Source private for now</i>
+    </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/robavelii/doc-hub-rag">Doc Hub RAG</a></h3>
-      Multi-tenant SaaS: a company uploads its knowledge base and gets a private, grounded AI assistant over it. Every tenant is fully isolated.
+      Multi-tenant SaaS where a company uploads its knowledge base and gets a private AI assistant over it. Each tenant is fully isolated.
       <br><br>
-      <code>FastAPI</code> <code>Celery</code> <code>pgvector</code> <code>React</code>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/api-sandbox">SpecTwin</a></h3>
-      A simulation workbench for repeatable API integration journeys, with a shared contract compiler and durable state.
-      <br><br>
-      <code>NestJS + Fastify</code> <code>Next.js</code> <code>PostgreSQL</code> <code>Playwright</code>
+      <code>Python</code> <code>FastAPI</code> <code>PostgreSQL</code> <code>pgvector</code>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/medassist-ai">MedAssist AI</a></h3>
-      Clinical decision support for healthcare professionals: triage, medication, lab and radiology modules, with prompt-injection guards and cost tracking.
+      <h3><a href="https://github.com/robavelii/rivet">Rivet</a></h3>
+      Multi-tenant workflow automation platform in the same space as Zapier, n8n and Make, written as an open-source reference for enterprise NestJS backend architecture.
       <br><br>
-      <code>FastAPI</code> <code>LiteLLM</code> <code>PostgreSQL</code>
+      <code>NestJS</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Redis</code>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/robavelii/hellgate">Hellgate</a></h3>
-      API gateway and auth service for microservices, deliberately language-agnostic so the services behind it can be written in anything.
+      <h3><a href="https://github.com/robavelii/medassist-ai">MedAssist AI</a></h3>
+      Clinical decision support for healthcare professionals: triage, medication, lab and radiology modules behind one chat, with prompt-injection guards, a response cache and per-endpoint cost tracking.
       <br><br>
-      <code>Java</code> <code>Kong</code> <code>JWT</code> <code>Redis</code>
+      <code>Python</code> <code>FastAPI</code> <code>LiteLLM</code> <code>PostgreSQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/robavelii/hellgate">Hellgate</a></h3>
+      API gateway and authentication service for microservice deployments, deliberately technology-agnostic so the services behind it can be written in anything.
+      <br><br>
+      <code>Java</code> <code>Spring Boot</code> <code>JWT</code> <code>Redis</code>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://robelfekadu.com/#projects">Everything else</a></h3>
+      The full list, including client work I can describe but not link, is on my site, with write-ups of how things work on the <a href="https://robelfekadu.com/blog">blog</a>.
+      <br><br>
+      <a href="https://robelfekadu.com">robelfekadu.com</a>
     </td>
   </tr>
 </table>
