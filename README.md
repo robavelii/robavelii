@@ -97,6 +97,10 @@ I build backends and the platforms around them: multi-tenant SaaS, AI and RAG se
 
 More projects, including client work I can describe but not link, are on <a href="https://robelfekadu.com/#projects">robelfekadu.com</a>, with write-ups on the <a href="https://robelfekadu.com/blog">blog</a>.
 
+## Open-source contributions
+
+- **[@nestjs/authentication](https://github.com/nestjs/authentication/pull/158)**, NestJS's official authentication package. Password reset by emailed code: guesses counted before they are checked, each code tied to the browser that asked for it, and one reset per email. Merged December 2026.
+
 ## Activity
 
 <picture>
